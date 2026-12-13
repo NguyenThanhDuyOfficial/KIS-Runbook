@@ -1,0 +1,26 @@
+{
+	"name": "web",
+	"version": "1.0.0",
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start",
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"lint": "biome lint .",
+		"lint:fix": "biome lint --write .",
+		"format": "biome format --write .",
+		"check": "biome check --write ."
+	},
+	"type": "module",
+	"dependencies": {
+		"@kis/typescript-config": "workspace:*",
+		"next": "^16.5.1",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
+	},
+	"devDependencies": {
+		"@types/node": "26.6.12",
+		"@types/react": "19.3.3",
+		"typescript": "7.0.2"
+	}
+}

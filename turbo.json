@@ -11,6 +11,22 @@
 		"dev": {
 			"persistent": true,
 			"cache": false
+		},
+		"lint": {
+			"dependsOn": ["^lint"],
+			"outputs": []
+		},
+		"lint:fix": {
+			"cache": false,
+			"outputs": []
+		},
+		"format": {
+			"cache": false,
+			"outputs": []
+		},
+		"check": {
+			"dependsOn": ["^check"],
+			"outputs": []
 		}
 	}
 }
