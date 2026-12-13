@@ -1,3 +1,5 @@
+import { NextIntlClientProvider } from "next-intl";
+
 export default function RootLayout({
 	children,
 }: {
@@ -5,7 +7,9 @@ export default function RootLayout({
 }) {
 	return (
 		<html lang="en">
-			<body>{children}</body>
+			<body>
+				<NextIntlClientProvider>{children}</NextIntlClientProvider>
+			</body>
 		</html>
 	);
 }
