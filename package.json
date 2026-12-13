@@ -4,7 +4,8 @@
   "description": "    Awesome runbook for IT Support 'Culi' ",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "check-types": "tsc --noEmit"
+    "check-types": "tsc --noEmit",
+    "biome": "pnpm biome check --write"
   },
   "author": "NguyenThanhDuyOfficial",
   "license": "GPL-3.0-only",
@@ -19,6 +20,7 @@
   "type": "module",
   "private": true,
   "devDependencies": {
+    "@biomejs/biome": "2.6.10",
     "turbo": "^2.11.14"
   }
 }
