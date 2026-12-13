@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "    Awesome runbook for IT Support 'Culi' ",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check-types": "tsc --noEmit"
   },
   "author": "NguyenThanhDuyOfficial",
   "license": "GPL-3.0-only",
@@ -16,5 +17,8 @@
   },
   "packageManager": "pnpm@12.29.0",
   "type": "module",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "turbo": "^2.11.14"
+  }
 }
