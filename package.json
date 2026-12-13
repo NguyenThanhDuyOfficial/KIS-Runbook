@@ -1,0 +1,20 @@
+{
+  "name": "KIS",
+  "version": "1.0.0",
+  "description": "    Awesome runbook for IT Support 'Culi' ",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "NguyenThanhDuyOfficial",
+  "license": "GPL-3.0-only",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
+  "type": "module",
+  "private": true
+}
