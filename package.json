@@ -21,6 +21,7 @@
   "private": true,
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
+    "lint-staged": "^17.7.0",
     "turbo": "^2.11.14"
   }
 }
