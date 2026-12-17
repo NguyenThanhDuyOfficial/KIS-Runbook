@@ -19,3 +19,39 @@ model Post {
   createdAt DateTime           @default(now()) @onCreate(now())
   updatedAt temporal.UpdatedAt
 }
+
+// 
+
+model Runbook {
+    id String @id @onCreate(cuid(2))
+    title String
+    slug String @unique
+    description String?
+    isPublished Boolean @default(false)
+    viewCount Int @default(0)
+
+    categoryId String
+    category Category @relation(fields: [categoryId],references[id])
+
+    symptoms String[]
+
+    steps RunbookStep[]
+
+    createdAt temporal.createdAt
+    updatedAt temporal.updatedAt
+  }
+
+model Category {
+    id String @id @onCreate(cuid(2))
+    name String @unique
+    slug String @unique
+    description String?
+    icon String?
+    color String?
+    order Int @default(0)
+
+    runbooks Runbook[]
+
+    createdAt temporal.createdAt
+    updatedAt temporal.updatedAt
+  }
